@@ -1,0 +1,5 @@
+username= input("Enter username:").strip().lower()
+print("username:", username)
+print("length:", len(username))
+print("Strats with letter:",username[0].isalpha())
+print("Alphanumeric:",username.isalnum())

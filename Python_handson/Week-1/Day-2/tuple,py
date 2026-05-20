@@ -1,0 +1,6 @@
+t1 = (1,2,2,2,3,5)
+print(t1.count(2))
+
+t2 = ("A","B","B","c","d")
+print(t2.index("B"))
+
